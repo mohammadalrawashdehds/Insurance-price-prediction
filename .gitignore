@@ -1,0 +1,79 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ========================
+# Jupyter Notebook
+# ========================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ========================
+# Environment & Config
+# ========================
+.env
+.env.local
+.env.*.local
+*.cfg
+*.ini
+!setup.cfg
+
+# ========================
+# OS & Editor Files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ========================
+# Data (optional — remove
+# if you want data tracked)
+# ========================
+# data/*.csv
+# data/*.xlsx
+# data/*.xls
+
+# ========================
+# Outputs & Models
+# ========================
+outputs/
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
